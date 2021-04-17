@@ -1,1 +1,1 @@
-Welcome to the libujson wiki!
+libujson - JSON API for C++ with utility applications.
